@@ -58,14 +58,14 @@ jobs:
       - name: Setup Ruby
         uses: ruby/setup-ruby@v1
         with:
-          ruby-version: "3.4" # Match Cinc Workstation 26's bundled Ruby
+          ruby-version: "4.0" # Match Cinc Workstation 26's bundled Ruby
           bundler-cache: true
       - name: Run RSpec
         run: |
           bundle exec rspec -f j -o tmp/rspec_results.json -f p
         shell: bash
       - name: RSpec Report
-        uses: SonicGarden/rspec-report-action@v9
+        uses: SonicGarden/rspec-report-action@v10
         with:
           token: ${{ secrets.token || secrets.GITHUB_TOKEN }}
           json-path: tmp/rspec_results.json
@@ -89,7 +89,7 @@ jobs:
       - name: Setup Ruby
         uses: ruby/setup-ruby@v1
         with:
-          ruby-version: "3.4" # Match Cinc Workstation 26's bundled Ruby
+          ruby-version: "4.0" # Match Cinc Workstation 26's bundled Ruby
           bundler-cache: true
       - name: Run Cookstyle
         run: |
