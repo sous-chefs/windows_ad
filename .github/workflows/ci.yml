@@ -27,7 +27,7 @@ jobs:
       - name: Check out code
         uses: actions/checkout@v7
       - name: Install Cinc Workstation
-        uses: sous-chefs/.github/.github/actions/install-workstation@v9.0.4
+        uses: sous-chefs/.github/.github/actions/install-workstation@v9.0.5
       - name: Verify directory role installation
         env:
           CHEF_LICENSE: accept-no-persist
